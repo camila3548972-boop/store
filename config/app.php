@@ -159,7 +159,7 @@ return [
         /*
          * Package Service Providers...
          */
-        DarrylDecode\Cart\CartServiceProvider::class,
+        // DarrylDecode\Cart\CartServiceProvider::class,
 
         /*
          * Application Service Providers...
@@ -180,7 +180,7 @@ return [
     */
 
     'aliases' => Facade::defaultAliases()->merge([
-        'Cart' => DarrylDecode\Cart\Facades\CartFacade::class,
+        // 'Cart' => DarrylDecode\Cart\Facades\CartFacade::class,
     ])->toArray(),
 
 ];
